@@ -11,11 +11,39 @@ import img8 from "../assets/royal/1.jpeg"
 // Single source of truth for the Speaking section cards AND the navbar "Speaking" dropdown.
 export const SPEAKING_ITEMS = [
   {
+    title:       'Facilitator',
+    description: "Facilitated an AI Masterclass introducing participants to core Artificial Intelligence concepts and real-world applications at one of Africa's leading innovation gatherings, held in Lagos.",
+    period:      'Omniverse Africa Summit 3.0',
+    src: img6,
+    link: '/omniverse_africa_summit',
+  },
+  {
+    title:       'Trainer',
+    description: "Jobina led a virtual training session at the Africa Digital Skills Conference on the business behind a small business's first online sale, covering how to sustain sales order after order.",
+    period:      'Africa Digital Skills Conference 2026',
+    src: img7,
+    link: '/africadigitalskills',
+  },
+  {
+    title:       'Facilator/Speaker',
+    description: "Facilitated entrepreneurship and innovation sessions for women founders in the Royal Iwere Foundation's flagship enterprise development programme, supporting participants with strategies for sustainable development.",
+    period:      'EstablishHER Academy',
+    src: img4,
+    link: '/royaliwere',
+  },
+  {
     title:       'Panelist',
     description: "Joined industry leaders at Jobberman Nigeria's flagship employability event to discuss workforce readiness, innovation, entrepreneurship, and the future of work, contributing to an event that equipped 1,000+ young people with skills.",
     period:      'Jobberman Edo Career Clinic 2025',
     src: img,
     link: '/jobberman',
+  },
+  {
+    title:       'Facilator/Panel Judge',
+    description: "Delivered a masterclass on Writing a Winning CV and Cover Letter and served as a judge during the Employability Challenge Grand Finale, evaluating candidates through competency-based interview simulations.",
+    period:      'JCIN-UNIBEN EBL',
+    src: img3,
+    link: '/jcin-uniben',
   },
   {
     title:       'Panelist',
@@ -32,39 +60,11 @@ export const SPEAKING_ITEMS = [
     link: '/girllead',
   },
   {
-    title:       'Facilator/Panel Judge',
-    description: "Delivered a masterclass on Writing a Winning CV and Cover Letter and served as a judge during the Employability Challenge Grand Finale, evaluating candidates through competency-based interview simulations.",
-    period:      'JCIN-UNIBEN EBL',
-    src: img3,
-    link: '/jcin-uniben',
-  },
-  {
-    title:       'Facilator/Speaker',
-    description: "Facilitated entrepreneurship and innovation sessions for women founders in the Royal Iwere Foundation's flagship enterprise development programme, supporting participants with strategies for sustainable development.",
-    period:      'EstablishHER Academy',
-    src: img4,
-    link: '/royaliwere',
-  },
-  {
     title:       'Panelist',
     description: "Joined a panel discussion at the University of Benin, guiding students, new graduates, and NYSC members through leadership, employability, and practical strategies for entering the economy after school.",
     period:      'Pathways to the Economy',
     src: img5,
     link: '/pathway_to_the_economy',
-  },
-  {
-    title:       'Facilitator',
-    description: "Facilitated an AI Masterclass introducing participants to core Artificial Intelligence concepts and real-world applications at one of Africa's leading innovation gatherings, held in Lagos.",
-    period:      'Omniverse Africa Summit 3.0',
-    src: img6,
-    link: '/omniverse_africa_summit',
-  },
-  {
-    title:       'Trainer',
-    description: "Jobina led a virtual training session at the Africa Digital Skills Conference on the business behind a small business's first online sale, covering how to sustain sales order after order.",
-    period:      'Africa Digital Skills Conference 2026',
-    src: img7,
-    link: '/africadigitalskills',
   },
   {
     title: "Mentor",
