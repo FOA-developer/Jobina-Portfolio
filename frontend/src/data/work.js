@@ -6,6 +6,7 @@ import img1 from '../assets/ng/2.webp'
 import img2 from '../assets/iom/1.webp'
 import img5 from '../assets/idice/3.jpeg'
 import img3 from "../assets/royal/1.jpeg"
+import img8 from "../assets/edoinnovates/1.png"
 
 
 // Single source of truth for the Work section cards AND the navbar "Work" dropdown.
@@ -31,6 +32,13 @@ export const WORK_ITEMS = [
     period:      '2019 — PRESENT',
     src: img,
     link: '/youth',
+  },
+  {
+    title:       'Edo Startup Grants',
+    description: "A partnership with CcHUB and the Gates Foundation linking Edo State's government and startup ecosystem, selecting 50 local startups across two tracks and awarding US$760,000 in equity-free grants for digital solutions.",
+    period:      '2023 — 2024',
+    src: img8,
+    link: '/edo-innovates',
   },
   {
     title:       'Tech Inclusion — Training for the the Visually Impaired',
