@@ -29,7 +29,7 @@ const Seg = () => {
         img={img4}
         impact = {impact}
         header="Sustainable e-Commerce for Growth (SE4G)"
-        period="September 2026 - Present"
+        period="2022 — 2026"
         description="The Centre for Digital Business and E-Commerce Skills is a flagship digital entrepreneurship initiative established through a strategic partnership between the Edo State Skills Development Agency (EdoJobs), through Edo Innovates, and the Deutsche Gesellschaft für Internationale Zusammenarbeit (GIZ) GmbH) under the Sustainable and Inclusive Economic Development for Decent Employment in Nigeria (SEDIN) Programme, through its Sustainable e-Commerce for Growth (SE4G) initiative."
         tags={['Digital Entrepreneurship', 'E-Commerce Skills Development', 'MSME Capacity Building']}
       /> 

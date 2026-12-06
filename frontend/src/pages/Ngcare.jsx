@@ -29,7 +29,7 @@ const Ngcare = () => {
         img={img4}
         impact = {impact}
         header="EDO-CARES (NG-CARES) Programme"
-        period="October 2024 - DECEMBER 2024"
+        period="2022"
         description="The NG-CARES Programme is a $750 million World Bank-funded PforR initiative addressing COVID-19's socio-economic impact across Nigeria. In Edo State, it was implemented through EdoCARES, supporting livelihoods, food security, and economic recovery. Under Result Area 3, the programme supported MSE recovery through operational grants, helping entrepreneurs restart operations, retain jobs, and rebuild resilience. In total, ₦645 million was disbursed to 2,219 micro and small enterprises statewide."
         tags={['Legal & Regulatory Compliance', 'Safeguarding ', 'Gender & Social Inclusion']}
       /> 

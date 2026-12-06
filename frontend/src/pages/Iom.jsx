@@ -27,7 +27,7 @@ const Iom = () => {
         img={img4}
         impact = {impact}
         header="IOM-EdoJobs Business Digitalisation Training for Returned Migrants"
-        period="October 2024 - DECEMBER 2024"
+        period="2022"
         description="The IOM-EdoJobs Business Digitalisation Training was implemented by the International Organization for Migration (IOM) in partnership with the Edo State Skills Development Agency (EdoJobs) to support the economic reintegration of returned migrants in Edo State. The programme equipped participants with digital and entrepreneurial skills to establish, strengthen, and sustain viable businesses, fostering economic independence and reducing the risk of irregular re-migration."
         tags={['Legal & Regulatory Compliance', 'Safeguarding ', 'Gender & Social Inclusion']}
       /> 
