@@ -3,10 +3,9 @@ import Navbar from "../components/main/Navbar";
 import Second from "../components/others/Second";
 import Contact from "../components/main/Contact";
 import img from "../assets/idice/img.JPG"
-import img2 from "../assets/idice/img2.JPG"
-import img4 from "../assets/idice/img4.JPG"
-import img3 from "../assets/idice/img3.JPG"
-import img1 from "../assets/idice/img1.jpg"
+import img4 from "../assets/idice/1.jpeg"
+import img3 from "../assets/idice/2.jpeg"
+import img1 from "../assets/idice/3.jpeg"
 import Gallery from "../components/others/Gallery";
 
 const impact = [
@@ -33,7 +32,7 @@ const Idice = () => {
         tags={['Jobs Empowerment', 'Enterprenurship ', 'Digital Skills']}
       /> 
       <Second
-        img={img2}
+        img={img4}
         header="Contributions"
         title="IDICE South-South Skills-to-Jobs Programme"
         description="Serving in her capacity as Bayelsa State Coordinator at Wootlab Innovations, Jobina Arinze provides delivery leadership, field team direction, financial management, and employment pathway oversight for the Bayelsa rollout of the iDICE South-South Skills-to-Jobs Programme. Her cross-functional role combines state programme delivery with partner engagement and financial control to ensure the six-state, 50,000-beneficiary rollout meets its targets for enrolment, completion, and placement."
