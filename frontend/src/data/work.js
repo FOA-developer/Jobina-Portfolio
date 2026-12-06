@@ -34,8 +34,8 @@ export const WORK_ITEMS = [
     link: '/youth',
   },
   {
-    title:       'Edo Startup Grants',
-    description: "A partnership with CcHUB and the Gates Foundation linking Edo State's government and startup ecosystem, selecting 50 local startups across two tracks and awarding US$760,000 in equity-free grants for digital solutions.",
+    title:       'Strengthening Edo State’s Digital Solutions Ecosystem',
+    description: "A CcHUB and Gates Foundation partnership that selected 50 Edo startups and awarded US$760,000 in equity-free grants for digital solutions.",
     period:      '2023 — 2024',
     src: img8,
     link: '/edo-innovates',
