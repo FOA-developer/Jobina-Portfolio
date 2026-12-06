@@ -21,7 +21,7 @@ export const WORK_ITEMS = [
   {
     title: 'Tech4Youth | GIZ Digital Transformation Center Nigeria',
     description: "Jobina leads career readiness and employer linkage for 200 participants in the first Tech4Youth Edo cohort, helping them build portfolios and prepare for interviews.",
-    period: 'Oct 2026 — Present',
+    period: 'Oct 2026 — Dec 2026',
     src: img3,
     link: '/tech4youth'
   },
@@ -35,7 +35,7 @@ export const WORK_ITEMS = [
   {
     title:       'Tech Inclusion — Training for the the Visually Impaired',
     description: 'An adaptive, accessibility-first ICT programme designed specifically for blind and visually impaired learners, removing barriers and opening pathways into the digital economy.',
-    period:      '2021 — PRESENT',
+    period:      '2021',
     src: img4,
     link: '/tech_inclusion_for_the_blind',
   },
@@ -49,21 +49,21 @@ export const WORK_ITEMS = [
   {
     title:       'Sustainable E-Commerce For Growth',
     description: "The Centre for Digital Business and E-Commerce Skills is an EdoJobs and GIZ initiative at the Edo Innovation Hub, equipping MSMEs with e-commerce skills.",
-    period:      '2022 — PRESENT',
+    period:      '2022 — 2026',
     src: img7,
     link: '/se4g',
   },
   {
     title:       'EdoCARES (NG-CARES) Programme',
     description: "The NG-CARES is a $750 million World Bank-funded  Programme that addressed COVID-19's socio-economic impact across Nigeria, implemented in Edo State through EdoCARES to support livelihoods and recovery.",
-    period:      '2022 — PRESENT',
+    period:      '2022',
     src: img1,
     link: '/ng_cares',
   },
   {
     title:       'IOM-EdoJobs Business Digitalisation Training for Returned Migrants',
     description: "The IOM-EdoJobs Business Digitalisation Training was implemented by the IOM in partnership with EdoJobs to support returned migrants in Edo State.",
-    period:      '2022 — PRESENT',
+    period:      '2022',
     src: img2,
     link: '/international_organization_for_migration',
   }
