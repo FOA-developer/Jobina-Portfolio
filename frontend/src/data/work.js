@@ -49,7 +49,7 @@ export const WORK_ITEMS = [
   {
     title:       'Sustainable E-Commerce For Growth',
     description: "The Centre for Digital Business and E-Commerce Skills is an EdoJobs and GIZ initiative at the Edo Innovation Hub, equipping MSMEs with e-commerce skills.",
-    period:      '2022 — 2026',
+    period:      '2026',
     src: img7,
     link: '/se4g',
   },
