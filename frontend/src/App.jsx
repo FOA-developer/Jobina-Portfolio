@@ -17,6 +17,7 @@ import Idice from './pages/Idice';
 import Omni from './pages/Omni';
 import TechYouth from './pages/TechYouth';
 import EstablishHer from './pages/EstabllishHer';
+import EdoInnovate from './pages/EdoInnovate';
 import AfricaSkill from './pages/AfricaSkill';
 
 
@@ -27,6 +28,7 @@ function App() {
       <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/youth" element={<Youth />} />
+        <Route path="/edo-innovates" element={<EdoInnovate />} />
         <Route path="/omniverse_africa_summit" element={<Omni />} />
         <Route path="/jobberman" element={<Jobberman />} />
         <Route path="/gritin_ai_conference" element={<Grit />} />
